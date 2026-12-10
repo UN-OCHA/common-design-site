@@ -1,5 +1,5 @@
 {
-    "_hash": "9ffa961a88960fc38a5a498104c03f5c30e9e3cd3fb1156333d094a2f9ae58b4",
+    "_hash": "be8676830ce88a328b1ca4f2fe12ce51475abf5074c250e789dcf943aef1ad3d",
     "patches": {
         "drupal/default_content": [
             {
@@ -29,20 +29,8 @@
             {
                 "package": "drupal/viewsreference",
                 "description": "Block titles have disappeared",
-                "url": "PATCHES/viewsreference-titles-disappeared-3585918-104.patch",
-                "sha256": "c8d54d7772aabfdb3e4cb58cd047a84d64d8a2a42ac251bfb3f310d03c7f0e9b",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            }
-        ],
-        "drupal/username_enumeration_prevention": [
-            {
-                "package": "drupal/username_enumeration_prevention",
-                "description": "Avoid leaking the path via Drupal.settings json",
-                "url": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288-19.patch",
-                "sha256": "0f48a8741c0f4fda2f07262197572706af01a0bb95d72cfe3127262a7290aaac",
+                "url": "https://git.drupalcode.org/project/viewsreference/-/merge_requests/104.diff",
+                "sha256": "9d46a5954e9173ceaf6f7570244457eb58ac200ffdd58dc9bf03e5580f156cf7",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"

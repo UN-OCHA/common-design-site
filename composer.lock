@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cf66c05a0a660ef465c95c46e9855c57",
+    "content-hash": "2d7da2da5345d615b42f2fdb5391b341",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -4493,35 +4493,33 @@
         },
         {
             "name": "drupal/viewsreference",
-            "version": "2.0.0-beta13",
+            "version": "dev-2.x",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/viewsreference.git",
-                "reference": "8.x-2.0-beta13"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/viewsreference-8.x-2.0-beta13.zip",
-                "reference": "8.x-2.0-beta13",
-                "shasum": "359a8051f7faa5e5a9b568cb0705eb73ff97ce62"
+                "reference": "6d445f1c350924f33663b25de463223cf98b5147"
             },
             "require": {
-                "drupal/core": "^10 || ^11 || ^12"
+                "drupal/core": "^10.3 || ^11.2 || ^12"
             },
             "conflict": {
                 "drupal/viewsreferennce": "*"
             },
             "require-dev": {
+                "drupal/hal": "^2",
                 "drupal/views_ajax_history": "1.x-dev"
             },
             "type": "drupal-module",
             "extra": {
+                "branch-alias": {
+                    "dev-2.x": "2.x-dev"
+                },
                 "drupal": {
-                    "version": "8.x-2.0-beta13",
-                    "datestamp": "1783759655",
+                    "version": "8.x-2.0-beta17+2-dev",
+                    "datestamp": "1796824314",
                     "security-coverage": {
                         "status": "not-covered",
-                        "message": "Beta releases are not covered by Drupal security advisories."
+                        "message": "Dev releases are not covered by Drupal security advisories."
                     }
                 }
             },
@@ -4550,6 +4548,7 @@
             "description": "Views reference",
             "homepage": "http://drupal.org/project/viewsreference",
             "keywords": [
+                "Content display",
                 "Drupal"
             ],
             "support": {
@@ -17009,6 +17008,7 @@
         "drupal/paragraphs_modal_edit": 15,
         "drupal/paragraphs_viewmode": 15,
         "drupal/samples": 10,
+        "drupal/viewsreference": 20,
         "unocha/ocha_media_content": 20
     },
     "prefer-stable": true,
@@ -17017,5 +17017,5 @@
         "php": ">=8.4"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
