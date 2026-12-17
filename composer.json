@@ -59,6 +59,7 @@
         "drupal/select_a11y": "^3",
         "drupal/stable": "^2.0",
         "drupal/stage_file_proxy": "^3",
+        "drupal/text_with_summary": "^1.0",
         "drupal/theme_switcher": "^2",
         "drupal/twig_tweak": "^3",
         "drupal/upgrade_status": "^4.3",
