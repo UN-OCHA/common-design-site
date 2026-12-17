@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "001022a10f6a9352c8b3ad0d418279aa",
+    "content-hash": "24ca3bf1d9945caf916a463327b2bf8d",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -11015,16 +11015,16 @@
         },
         {
             "name": "unocha/ocha_integrations",
-            "version": "v2.0.4",
+            "version": "v3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/UN-OCHA/ocha_integrations.git",
-                "reference": "c7ccf56f9508dac4a7ca8662e1d6c58301fb447d"
+                "reference": "7930535e0b6847f6af03595edb3b9ea1b952bbd2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/UN-OCHA/ocha_integrations/zipball/c7ccf56f9508dac4a7ca8662e1d6c58301fb447d",
-                "reference": "c7ccf56f9508dac4a7ca8662e1d6c58301fb447d",
+                "url": "https://api.github.com/repos/UN-OCHA/ocha_integrations/zipball/7930535e0b6847f6af03595edb3b9ea1b952bbd2",
+                "reference": "7930535e0b6847f6af03595edb3b9ea1b952bbd2",
                 "shasum": ""
             },
             "require": {
@@ -11041,10 +11041,10 @@
             ],
             "support": {
                 "issues": "https://github.com/UN-OCHA/ocha_integrations/issues",
-                "source": "https://github.com/UN-OCHA/ocha_integrations/tree/v2.0.4"
+                "source": "https://github.com/UN-OCHA/ocha_integrations/tree/v3.0.0"
             },
-            "time": "2023-11-01T13:43:13+00:00",
-            "published-time": "2023-11-01T13:44:01+00:00"
+            "time": "2026-12-17T06:43:42+00:00",
+            "published-time": "2026-12-17T06:45:31+00:00"
         },
         {
             "name": "unocha/ocha_media_content",
@@ -11052,12 +11052,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/UN-OCHA/ocha_media_content.git",
-                "reference": "7fe2a901cbd5942a535691fd8232d8f319e63595"
+                "reference": "f1bfd8c6ed48774dc82d1be6b1be9751e7e9a047"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/UN-OCHA/ocha_media_content/zipball/7fe2a901cbd5942a535691fd8232d8f319e63595",
-                "reference": "7fe2a901cbd5942a535691fd8232d8f319e63595",
+                "url": "https://api.github.com/repos/UN-OCHA/ocha_media_content/zipball/f1bfd8c6ed48774dc82d1be6b1be9751e7e9a047",
+                "reference": "f1bfd8c6ed48774dc82d1be6b1be9751e7e9a047",
                 "shasum": ""
             },
             "require": {
@@ -11078,8 +11078,8 @@
                 "issues": "https://github.com/UN-OCHA/ocha_media_content/issues",
                 "source": "https://github.com/UN-OCHA/ocha_media_content/tree/main"
             },
-            "time": "2023-09-19T10:05:51+00:00",
-            "published-time": "2025-08-19T14:56:14+00:00"
+            "time": "2026-12-17T06:46:14+00:00",
+            "published-time": "2026-12-17T06:46:18+00:00"
         },
         {
             "name": "unocha/ocha_monitoring",
